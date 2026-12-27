@@ -1,5 +1,9 @@
 # Change Log
 
+## [v0.0.9] - 27.12.2026
+### Changed
+* Added support of Go 1.27.5
+
 ## [v0.0.8] - 21.07.2025
 ### Fixed
 * Fixed bug with infinite connection via unix-socket connection 
