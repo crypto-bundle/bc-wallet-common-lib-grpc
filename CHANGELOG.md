@@ -1,5 +1,10 @@
 # Change Log
 
+## [Unreleased]
+### Changed
+* Migrated the linting configuration to golangci-lint v2
+* Aligned the linting configuration Go version with the module toolchain
+
 ## [v0.0.9] - 27.12.2026
 ### Changed
 * Added support of Go 1.27.5
